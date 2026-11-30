@@ -1,0 +1,54 @@
+{
+  "owen_vs_quadrature_max_abs_error": 3.3306690738754696e-16,
+  "pairs": {
+    "overlapping": {
+      "n": 150,
+      "E1_series_vs_closed_form_max_err": 1.3877787807814457e-15,
+      "E2_max_excess_over_bound": 2.220446049250313e-16,
+      "E2_violations": 0,
+      "E5_outside_LP_bounds": 0,
+      "E5_makarov_minus_LP_max_abs": 2.220446049250313e-16,
+      "B_tightness_median": 0.009674067856937122,
+      "B_tightness_max": 0.8430338441044385,
+      "B_vacuous_fraction": 0.0,
+      "LP_width_mean": 0.12673119474422276
+    },
+    "shadow": {
+      "n": 150,
+      "E1_series_vs_closed_form_max_err": 1.6653345369377348e-15,
+      "E2_max_excess_over_bound": 5.551115123125783e-17,
+      "E2_violations": 0,
+      "E5_outside_LP_bounds": 0,
+      "E5_makarov_minus_LP_max_abs": 3.3306690738754696e-16,
+      "B_tightness_median": 0.34304801761282233,
+      "B_tightness_max": 0.9987762965668255,
+      "B_vacuous_fraction": 0.0,
+      "LP_width_mean": 0.19476172272370254
+    },
+    "disjoint": {
+      "n": 100,
+      "E1_series_vs_closed_form_max_err": 2.220446049250313e-16,
+      "E2_max_excess_over_bound": 0.0,
+      "E2_violations": 0,
+      "E5_outside_LP_bounds": 0,
+      "E5_makarov_minus_LP_max_abs": 2.220446049250313e-16,
+      "B_tightness_median": 0.0,
+      "B_tightness_max": 0.0,
+      "B_vacuous_fraction": 0.0,
+      "LP_width_mean": 0.10056719273628512,
+      "E4_max_range_in_rho": 0.0
+    }
+  },
+  "placebo": {
+    "n": 200,
+    "max_increase_on_0_1": 1.1102230246251565e-16,
+    "max_second_difference": 2.220446049250313e-16,
+    "max_chord_violation": 2.220446049250313e-16
+  },
+  "conditioning": {
+    "n": 100,
+    "violations": 0,
+    "mean_width_reduction": 0.21099065841428483,
+    "min_width_reduction": -5.551115123125783e-17
+  }
+}

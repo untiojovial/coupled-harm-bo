@@ -1,0 +1,228 @@
+{
+ "panel": "P1_artificial",
+ "regime": "nearest",
+ "datasets": 20,
+ "note": "EXPLORATORY, post hoc",
+ "E1_placebo": {
+  "by_rho": {
+   "0.0": {
+    "h": [
+     0.039749999999999994,
+     0.0225,
+     0.06
+    ],
+    "poi_minus_half": [
+     -0.0016249999999999986,
+     -0.014128125000000005,
+     0.010000000000000009
+    ]
+   },
+   "0.25": {
+    "h": [
+     0.03424999999999999,
+     0.01925,
+     0.05125
+    ],
+    "poi_minus_half": [
+     -0.002250000000000002,
+     -0.014125000000000004,
+     0.008378125000000014
+    ]
+   },
+   "0.5": {
+    "h": [
+     0.02175,
+     0.01175,
+     0.03375
+    ],
+    "poi_minus_half": [
+     -0.0032500000000000085,
+     -0.012250000000000007,
+     0.004253125000000015
+    ]
+   },
+   "0.75": {
+    "h": [
+     0.016,
+     0.00825,
+     0.02475
+    ],
+    "poi_minus_half": [
+     -0.005499999999999991,
+     -0.013374999999999988,
+     0.002750000000000005
+    ]
+   },
+   "0.9": {
+    "h": [
+     0.00775,
+     0.00425,
+     0.0115
+    ],
+    "poi_minus_half": [
+     0.0020000000000000044,
+     -0.0022499999999999938,
+     0.00625
+    ]
+   },
+   "1.0": {
+    "h": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "poi_minus_half": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "mean_h_slopes": [
+   -0.022,
+   -0.05,
+   -0.023,
+   -0.055,
+   -0.0775
+  ],
+  "decreasing": true,
+  "concave": false
+ },
+ "E2_signed": {
+  "local": {
+   "h0_minus_h1": [
+    0.039749999999999994,
+    0.022000000000000002,
+    0.060499999999999984
+   ],
+   "poi0_minus_poi1": [
+    -0.0016249999999999986,
+    -0.01337812500000001,
+    0.010000000000000012
+   ],
+   "median_overlap": 1.0,
+   "median_agreement": 1.0
+  },
+  "transfer": {
+   "h0_minus_h1": [
+    0.03325,
+    0.017750000000000002,
+    0.0505
+   ],
+   "poi0_minus_poi1": [
+    -0.002624999999999994,
+    -0.014499999999999999,
+    0.008375000000000004
+   ],
+   "median_overlap": 0.990208,
+   "median_agreement": 0.9675
+  },
+  "icm": {
+   "h0_minus_h1": [
+    -0.0007499999999999984,
+    -0.004006249999999999,
+    0.0027500000000000033
+   ],
+   "poi0_minus_poi1": [
+    -0.006750000000000009,
+    -0.019874999999999997,
+    0.003874999999999995
+   ],
+   "median_overlap": 0.576459,
+   "median_agreement": 0.0
+  },
+  "icm_0.25": {
+   "h0_minus_h1": [
+    0.006500000000000001,
+    0.0012499999999999996,
+    0.012499999999999994
+   ],
+   "poi0_minus_poi1": [
+    -0.008375000000000007,
+    -0.01875,
+    0.0013749999999999873
+   ],
+   "median_overlap": 0.632084,
+   "median_agreement": 0.0
+  },
+  "icm_0.1": {
+   "h0_minus_h1": [
+    0.009750000000000002,
+    0.004250000000000001,
+    0.016000000000000004
+   ],
+   "poi0_minus_poi1": [
+    -0.006625000000000003,
+    -0.013500000000000009,
+    0.0004999999999999921
+   ],
+   "median_overlap": 0.710833,
+   "median_agreement": 0.015
+  }
+ },
+ "E3_range_confound": {
+  "placebo_median_range_poi": 0.030000000000000054,
+  "placebo_median_range_h": 0.0275,
+  "bernoulli_se_at_half": 0.035355339059327376,
+  "bernoulli_se_at_median_h0": 0.011039701082909808,
+  "comment": "Population PoI range of the placebo is 0 (Prop. C2e); the observed range is Monte Carlo noise. A range statistic compares noise floors, not coupling sensitivity."
+ },
+ "E3_signed_alternative": {
+  "mean_signed_h_shift": 0.0121875,
+  "mean_signed_poi_shift": -0.006093750000000004,
+  "mean_abs_poi_shift": 0.016968750000000005,
+  "wilcoxon_signed_h_gt_signed_poi_p": 0.0007162094116210938
+ },
+ "E4_noise_scale": {
+  "median_sigma": 0.009331053486446892,
+  "spearman_sigma_placebo_h0": -0.008333419422821637,
+  "flips_by_sigma_over_delta": {
+   "[0,0.5)": [
+    0,
+    3
+   ],
+   "[0.5,1)": [
+    0,
+    0
+   ],
+   "[1,2)": [
+    1,
+    8
+   ],
+   "[2,4)": [
+    0,
+    6
+   ],
+   "[4,inf)": [
+    1,
+    3
+   ]
+  }
+ },
+ "E5_mechanism": {
+  "flips": {
+   "local": 2,
+   "transfer": 2,
+   "icm": 0,
+   "icm_0.25": 0,
+   "icm_0.1": 1
+  },
+  "transfer_flips_also_placebo": 2,
+  "direction_all_reject_at_0_accept_at_1": {
+   "local": true,
+   "transfer": true,
+   "icm": true,
+   "icm_0.25": true,
+   "icm_0.1": true
+  }
+ },
+ "E6_regret_scale": {
+  "median_sd_placebo_D": 0.0027767359447284008,
+  "median_mean_local_cost": 0.00871020975,
+  "fraction_sd_below_delta": 0.8,
+  "spearman_sdD_placebo_h0": 0.8162025393151029,
+  "flips_sd_below_delta": 0,
+  "flips_sd_above_delta": 2,
+  "datasets_sd_above_delta": 4
+ }
+}

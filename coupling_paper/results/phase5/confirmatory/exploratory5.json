@@ -1,0 +1,245 @@
+{
+ "E1": {
+  "P1": {
+   "phase3_strict": [
+    "openml-1067",
+    "openml-1068",
+    "openml-46962",
+    "pmlb-analcatdata_lawsuit",
+    "pmlb-ann_thyroid",
+    "pmlb-backache",
+    "pmlb-collins",
+    "pmlb-glass2",
+    "pmlb-hypothyroid",
+    "pmlb-page_blocks"
+   ],
+   "crossings": {
+    "bernstein": [
+     "openml-1068",
+     "openml-46962",
+     "pmlb-analcatdata_lawsuit",
+     "pmlb-page_blocks"
+    ],
+    "protected_6": [
+     "openml-1068",
+     "openml-46962",
+     "pmlb-analcatdata_lawsuit",
+     "pmlb-ann_thyroid",
+     "pmlb-glass2",
+     "pmlb-hypothyroid",
+     "pmlb-page_blocks"
+    ],
+    "protected_12": [
+     "openml-1068",
+     "openml-46962",
+     "pmlb-analcatdata_lawsuit",
+     "pmlb-glass2",
+     "pmlb-page_blocks"
+    ],
+    "lp_12": [
+     "openml-1068",
+     "openml-46962",
+     "pmlb-analcatdata_lawsuit",
+     "pmlb-glass2",
+     "pmlb-page_blocks"
+    ]
+   },
+   "inside_phase3": {
+    "bernstein": 4,
+    "protected_6": 7,
+    "protected_12": 5,
+    "lp_12": 5
+   },
+   "bernstein_locations": [
+    {
+     "target": "openml-1068",
+     "arm": "transfer",
+     "reject": [
+      0.0,
+      0.312
+     ],
+     "accept": [
+      0.952,
+      1.0
+     ]
+    },
+    {
+     "target": "openml-46962",
+     "arm": "transfer",
+     "reject": [
+      0.0,
+      0.091
+     ],
+     "accept": [
+      0.921,
+      1.0
+     ]
+    },
+    {
+     "target": "pmlb-analcatdata_lawsuit",
+     "arm": "transfer",
+     "reject": [
+      0.0,
+      0.403
+     ],
+     "accept": [
+      0.948,
+      1.0
+     ]
+    },
+    {
+     "target": "pmlb-page_blocks",
+     "arm": "transfer",
+     "reject": [
+      0.0,
+      0.72
+     ],
+     "accept": [
+      0.972,
+      1.0
+     ]
+    }
+   ]
+  },
+  "P3": {
+   "phase3_strict": [
+    "openml-41980",
+    "openml-42688",
+    "openml-44139",
+    "openml-44145",
+    "openml-45043",
+    "pmlb-556_analcatdata_apnea2",
+    "pmlb-auto_insurance_losses"
+   ],
+   "crossings": {
+    "bernstein": [
+     "openml-41980",
+     "openml-42688",
+     "pmlb-auto_insurance_losses"
+    ],
+    "protected_6": [
+     "openml-41980",
+     "openml-42688",
+     "openml-44139",
+     "pmlb-230_machine_cpu",
+     "pmlb-556_analcatdata_apnea2",
+     "pmlb-auto_insurance_losses"
+    ],
+    "protected_12": [
+     "openml-41980",
+     "openml-42688",
+     "openml-44139",
+     "pmlb-auto_insurance_losses"
+    ],
+    "lp_12": [
+     "openml-41980",
+     "openml-42688",
+     "pmlb-auto_insurance_losses"
+    ]
+   },
+   "inside_phase3": {
+    "bernstein": 3,
+    "protected_6": 5,
+    "protected_12": 4,
+    "lp_12": 3
+   },
+   "bernstein_locations": [
+    {
+     "target": "openml-41980",
+     "arm": "transfer",
+     "reject": [
+      0.0,
+      0.194
+     ],
+     "accept": [
+      0.937,
+      1.0
+     ]
+    },
+    {
+     "target": "openml-42688",
+     "arm": "transfer",
+     "reject": [
+      0.0,
+      0.704
+     ],
+     "accept": [
+      0.984,
+      1.0
+     ]
+    },
+    {
+     "target": "pmlb-auto_insurance_losses",
+     "arm": "transfer",
+     "reject": [
+      0.0,
+      0.809
+     ],
+     "accept": [
+      0.978,
+      1.0
+     ]
+    }
+   ]
+  }
+ },
+ "E2": {
+  "P1|1.0|bayes": {
+   "ratio": 0.7621440536013401,
+   "excess": -0.0001280072363409406,
+   "cost": -0.0021390007643312106,
+   "frontier_cost": -0.00201099352799027
+  },
+  "P1|1.0|robust": {
+   "ratio": 0.24790619765494137,
+   "excess": 5.366993422526649e-05,
+   "cost": -0.0006004554331210191,
+   "frontier_cost": -0.0006541253673462856
+  },
+  "P1|0.0|bayes": {
+   "ratio": 0.9449064449064449,
+   "excess": -0.0003897668585589177,
+   "cost": -0.0021511456878980893,
+   "frontier_cost": -0.0017613788293391716
+  },
+  "P1|0.0|robust": {
+   "ratio": 0.893970893970894,
+   "excess": 0.0003346349801751612,
+   "cost": -0.0005980182038216561,
+   "frontier_cost": -0.0009326531839968173
+  },
+  "P3|1.0|bayes": {
+   "ratio": 0.5991735537190083,
+   "excess": -0.0008696604715534792,
+   "cost": -0.0028201829999999995,
+   "frontier_cost": -0.0019505225284465204
+  },
+  "P3|1.0|robust": {
+   "ratio": 0.20867768595041325,
+   "excess": -1.0471505210204904e-05,
+   "cost": -0.0006897914202898551,
+   "frontier_cost": -0.0006793199150796502
+  },
+  "P3|0.0|bayes": {
+   "ratio": 0.8848821081830789,
+   "excess": -0.0013802023182795712,
+   "cost": -0.002837799826086956,
+   "frontier_cost": -0.0014575975078073848
+  },
+  "P3|0.0|robust": {
+   "ratio": 0.8183079056865465,
+   "excess": -0.00022175747807386543,
+   "cost": -0.0006608116231884058,
+   "frontier_cost": -0.00043905414511454037
+  }
+ },
+ "E3": {
+  "case": "interior_3",
+  "lp_reps": 50,
+  "lp_errors": 4,
+  "node_miss_first50": 4,
+  "node_miss_rate_all": 0.025499999999999967,
+  "errors_with_node_miss": 4,
+  "errors_with_node_cover": 0
+ }
+}

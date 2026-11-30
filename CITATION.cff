@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the paper below."
+title: "coupled-harm-bo: code, protocols and results"
+authors:
+  - family-names: "Pérez González"
+    given-names: "Eduardo"
+license: Apache-2.0
+repository-code: "https://github.com/untiojovial/coupled-harm-bo"
+preferred-citation:
+  type: article
+  title: "Is Transfer Safe? It Depends on the Coupling: Certified Harm Curves for Comparing Adaptive Optimizers"
+  authors:
+    - family-names: "Pérez González"
+      given-names: "Eduardo"
+  journal: "Journal of Machine Learning Research"
+  year: 2026
+  notes: "Submitted; under review."

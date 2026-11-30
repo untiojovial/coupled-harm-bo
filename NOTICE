@@ -1,0 +1,19 @@
+coupled-harm-bo
+Copyright 2026 Eduardo Pérez González
+
+Licences of the material in this repository:
+
+- Source code (all *.py and *.sh files, including coupling_paper/software/coupledharm): Apache License,
+  Version 2.0 (see LICENSE).
+- Documentation, preregistered protocols, results reports, figures and result files (*.md, *.json, *.json.gz,
+  *.jsonl and *.pdf produced by this project): Creative Commons Attribution 4.0 International (see
+  LICENSE-CC-BY-4.0.md).
+
+reference/ contains a byte-identical snapshot of the Gaussian-process and transfer-policy implementations that
+the studies import, from the author's axisforge-bo package (version 0.2.0), under the Apache License 2.0
+(reference/LICENSE). Checksums are in reference/SHA256SUMS.
+
+The data sets used by the studies come from OpenML (https://www.openml.org) and PMLB
+(https://github.com/EpistasisLab/pmlb) under their own terms. They are not redistributed here; the manifests in
+coupling_paper/phase2/results identify them and let them be downloaded and verified. The tables of validation
+scores in coupling_paper/results are derived results of this project.

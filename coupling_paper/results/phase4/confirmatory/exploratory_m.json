@@ -1,0 +1,51 @@
+{
+ "local": {
+  "datasets": 157,
+  "median_P_M_positive": 1.0,
+  "median_EM": 5.32,
+  "bound_at_1_below_margin": 0,
+  "spearman_EM_h0": -0.3783853592426967,
+  "spearman_EM_abs_shift": -0.3783853592426967
+ },
+ "transfer": {
+  "datasets": 157,
+  "median_P_M_positive": 1.0,
+  "median_EM": 5.275,
+  "bound_at_1_below_margin": 0,
+  "spearman_EM_h0": -0.4186552634523212,
+  "spearman_EM_abs_shift": -0.33090757727444314
+ },
+ "icm": {
+  "datasets": 157,
+  "median_P_M_positive": 0.995,
+  "median_EM": 4.055,
+  "bound_at_1_below_margin": 0,
+  "spearman_EM_h0": -0.22257752039912107,
+  "spearman_EM_abs_shift": -0.1276631595938693
+ },
+ "icm_0.25": {
+  "datasets": 157,
+  "median_P_M_positive": 0.995,
+  "median_EM": 4.215,
+  "bound_at_1_below_margin": 0,
+  "spearman_EM_h0": -0.29954622115886226,
+  "spearman_EM_abs_shift": -0.09440075895210918
+ },
+ "icm_0.1": {
+  "datasets": 157,
+  "median_P_M_positive": 1.0,
+  "median_EM": 4.525,
+  "bound_at_1_below_margin": 0,
+  "spearman_EM_h0": -0.40026919172352515,
+  "spearman_EM_abs_shift": -0.15356949999788003
+ },
+ "rgpe": {
+  "datasets": 157,
+  "median_P_M_positive": 0.99,
+  "median_EM": 3.41,
+  "bound_at_1_below_margin": 0,
+  "spearman_EM_h0": 0.09474439531562145,
+  "spearman_EM_abs_shift": -0.0693513309279863
+ },
+ "note": "exploratory, written after G8 was seen"
+}

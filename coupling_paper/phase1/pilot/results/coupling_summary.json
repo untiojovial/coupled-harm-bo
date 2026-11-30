@@ -1,0 +1,351 @@
+{
+  "elapsed_seconds": 71.3,
+  "0.025": {
+    "local": {
+      "curve": {
+        "-1.0": {
+          "harm": 0.005,
+          "mean_D": -0.00015695373503440358,
+          "soft_agreement": 0.969964661334342,
+          "identical_cost": 0.543125
+        },
+        "-0.5": {
+          "harm": 0.00875,
+          "mean_D": -4.179726324144345e-05,
+          "soft_agreement": 0.971561518396152,
+          "identical_cost": 0.595
+        },
+        "0.0": {
+          "harm": 0.008125,
+          "mean_D": 3.029547353727395e-06,
+          "soft_agreement": 0.9755418338931772,
+          "identical_cost": 0.633125
+        },
+        "0.5": {
+          "harm": 0.00625,
+          "mean_D": 2.8667232097677908e-05,
+          "soft_agreement": 0.9804400897829945,
+          "identical_cost": 0.71
+        },
+        "0.8": {
+          "harm": 0.005,
+          "mean_D": 8.555008521346124e-05,
+          "soft_agreement": 0.9874556683057684,
+          "identical_cost": 0.794375
+        },
+        "0.95": {
+          "harm": 0.003125,
+          "mean_D": 5.814343190538784e-05,
+          "soft_agreement": 0.9931176549919841,
+          "identical_cost": 0.8825
+        },
+        "1.0": {
+          "harm": 0.0,
+          "mean_D": 0.0,
+          "soft_agreement": 1.0,
+          "identical_cost": 1.0
+        }
+      },
+      "chaos_bound_mean": 0.015403535348545275,
+      "observed_gap_mean": 0.008125,
+      "tasks_gap_above_bound": 0,
+      "conditional_bounds": [
+        0.0,
+        0.011875
+      ],
+      "pooled_bounds": [
+        0.0,
+        0.591875
+      ]
+    },
+    "transfer": {
+      "curve": {
+        "-1.0": {
+          "harm": 0.03,
+          "mean_D": -0.003432231055991328,
+          "soft_agreement": 0.8724719275044799,
+          "identical_cost": 0.456875
+        },
+        "-0.5": {
+          "harm": 0.03375,
+          "mean_D": -0.003321980109769484,
+          "soft_agreement": 0.8730740616373529,
+          "identical_cost": 0.495625
+        },
+        "0.0": {
+          "harm": 0.033125,
+          "mean_D": -0.003243619398314353,
+          "soft_agreement": 0.8762531082921461,
+          "identical_cost": 0.530625
+        },
+        "0.5": {
+          "harm": 0.03125,
+          "mean_D": -0.0032401495108197527,
+          "soft_agreement": 0.8805271057819226,
+          "identical_cost": 0.585625
+        },
+        "0.8": {
+          "harm": 0.03,
+          "mean_D": -0.0032216838205019714,
+          "soft_agreement": 0.8868568949785824,
+          "identical_cost": 0.653125
+        },
+        "0.95": {
+          "harm": 0.028125,
+          "mean_D": -0.003241681349730469,
+          "soft_agreement": 0.8924880818377123,
+          "identical_cost": 0.725625
+        },
+        "1.0": {
+          "harm": 0.025,
+          "mean_D": -0.0033115334732568345,
+          "soft_agreement": 0.8989968292236016,
+          "identical_cost": 0.820625
+        }
+      },
+      "chaos_bound_mean": 0.015403535348545275,
+      "observed_gap_mean": 0.008125,
+      "tasks_gap_above_bound": 0,
+      "conditional_bounds": [
+        0.025,
+        0.036875000000000005
+      ],
+      "pooled_bounds": [
+        0.0,
+        0.54375
+      ]
+    },
+    "icm": {
+      "curve": {
+        "-1.0": {
+          "harm": 0.0475,
+          "mean_D": -0.009439779701598282,
+          "soft_agreement": 0.7180857964399564,
+          "identical_cost": 0.24375
+        },
+        "-0.5": {
+          "harm": 0.048125,
+          "mean_D": -0.009559509658301692,
+          "soft_agreement": 0.7165535849780494,
+          "identical_cost": 0.249375
+        },
+        "0.0": {
+          "harm": 0.0475,
+          "mean_D": -0.009545298769391905,
+          "soft_agreement": 0.7177144860103593,
+          "identical_cost": 0.2625
+        },
+        "0.5": {
+          "harm": 0.04625,
+          "mean_D": -0.00949533681050395,
+          "soft_agreement": 0.7204469710474651,
+          "identical_cost": 0.2725
+        },
+        "0.8": {
+          "harm": 0.045,
+          "mean_D": -0.009507759550739774,
+          "soft_agreement": 0.7223772798863234,
+          "identical_cost": 0.291875
+        },
+        "0.95": {
+          "harm": 0.0475,
+          "mean_D": -0.009539299814879356,
+          "soft_agreement": 0.7170753422030717,
+          "identical_cost": 0.295625
+        },
+        "1.0": {
+          "harm": 0.048125,
+          "mean_D": -0.009462171471508516,
+          "soft_agreement": 0.7167581808729494,
+          "identical_cost": 0.29625
+        }
+      },
+      "chaos_bound_mean": 0.008945355402508844,
+      "observed_gap_mean": 0.0006250000000000006,
+      "tasks_gap_above_bound": 0,
+      "conditional_bounds": [
+        0.046875,
+        0.05
+      ],
+      "pooled_bounds": [
+        0.021875,
+        0.433125
+      ]
+    },
+    "placebo_monotonicity_violations_per_task": 5
+  },
+  "0.1": {
+    "local": {
+      "curve": {
+        "-1.0": {
+          "harm": 0.10625,
+          "mean_D": 0.001383066341874373,
+          "soft_agreement": 0.801817321073945,
+          "identical_cost": 0.305625
+        },
+        "-0.5": {
+          "harm": 0.113125,
+          "mean_D": 0.001641939181886348,
+          "soft_agreement": 0.798481428184799,
+          "identical_cost": 0.290625
+        },
+        "0.0": {
+          "harm": 0.101875,
+          "mean_D": 0.0013441796618929285,
+          "soft_agreement": 0.8113953498023605,
+          "identical_cost": 0.335625
+        },
+        "0.5": {
+          "harm": 0.08,
+          "mean_D": 0.0005219556460730749,
+          "soft_agreement": 0.8455539821509919,
+          "identical_cost": 0.40875
+        },
+        "0.8": {
+          "harm": 0.06,
+          "mean_D": 9.196730061701852e-05,
+          "soft_agreement": 0.8830845711272616,
+          "identical_cost": 0.501875
+        },
+        "0.95": {
+          "harm": 0.033125,
+          "mean_D": -7.052365893151146e-05,
+          "soft_agreement": 0.9303012507633448,
+          "identical_cost": 0.666875
+        },
+        "1.0": {
+          "harm": 0.0,
+          "mean_D": 0.0,
+          "soft_agreement": 1.0,
+          "identical_cost": 1.0
+        }
+      },
+      "chaos_bound_mean": 0.34505950696400356,
+      "observed_gap_mean": 0.10187500000000001,
+      "tasks_gap_above_bound": 2,
+      "conditional_bounds": [
+        0.0,
+        0.146875
+      ],
+      "pooled_bounds": [
+        0.0,
+        0.72875
+      ]
+    },
+    "transfer": {
+      "curve": {
+        "-1.0": {
+          "harm": 0.116875,
+          "mean_D": 0.00014202963117878394,
+          "soft_agreement": 0.7488538891755394,
+          "identical_cost": 0.2975
+        },
+        "-0.5": {
+          "harm": 0.124375,
+          "mean_D": 0.0005933653021700208,
+          "soft_agreement": 0.7412988423688666,
+          "identical_cost": 0.28
+        },
+        "0.0": {
+          "harm": 0.119375,
+          "mean_D": 0.0003586008957501133,
+          "soft_agreement": 0.7449447844956307,
+          "identical_cost": 0.314375
+        },
+        "0.5": {
+          "harm": 0.101875,
+          "mean_D": -0.00023390201024664866,
+          "soft_agreement": 0.7696760300201794,
+          "identical_cost": 0.36875
+        },
+        "0.8": {
+          "harm": 0.0875,
+          "mean_D": -0.0004905078818980309,
+          "soft_agreement": 0.7958620917987838,
+          "identical_cost": 0.4425
+        },
+        "0.95": {
+          "harm": 0.069375,
+          "mean_D": -0.00044853474261306343,
+          "soft_agreement": 0.8297516453521286,
+          "identical_cost": 0.575625
+        },
+        "1.0": {
+          "harm": 0.04125,
+          "mean_D": -0.00035709842353239755,
+          "soft_agreement": 0.8857483755181577,
+          "identical_cost": 0.84875
+        }
+      },
+      "chaos_bound_mean": 0.2994442769772185,
+      "observed_gap_mean": 0.078125,
+      "tasks_gap_above_bound": 2,
+      "conditional_bounds": [
+        0.03,
+        0.161875
+      ],
+      "pooled_bounds": [
+        0.019375,
+        0.67875
+      ]
+    },
+    "icm": {
+      "curve": {
+        "-1.0": {
+          "harm": 0.128125,
+          "mean_D": -0.009382466264500693,
+          "soft_agreement": 0.5399892664048876,
+          "identical_cost": 0.12
+        },
+        "-0.5": {
+          "harm": 0.12625,
+          "mean_D": -0.009252999682480924,
+          "soft_agreement": 0.5389935059728896,
+          "identical_cost": 0.120625
+        },
+        "0.0": {
+          "harm": 0.123125,
+          "mean_D": -0.009230927338754833,
+          "soft_agreement": 0.5447188082622361,
+          "identical_cost": 0.130625
+        },
+        "0.5": {
+          "harm": 0.12875,
+          "mean_D": -0.009075272156072033,
+          "soft_agreement": 0.544010629346214,
+          "identical_cost": 0.139375
+        },
+        "0.8": {
+          "harm": 0.130625,
+          "mean_D": -0.009076997645626304,
+          "soft_agreement": 0.5476457989138033,
+          "identical_cost": 0.145
+        },
+        "0.95": {
+          "harm": 0.126875,
+          "mean_D": -0.009092148905730412,
+          "soft_agreement": 0.5495437159618957,
+          "identical_cost": 0.164375
+        },
+        "1.0": {
+          "harm": 0.124375,
+          "mean_D": -0.00928587655975565,
+          "soft_agreement": 0.5512139169746899,
+          "identical_cost": 0.171875
+        }
+      },
+      "chaos_bound_mean": 0.2116309100484613,
+      "observed_gap_mean": 0.025,
+      "tasks_gap_above_bound": 1,
+      "conditional_bounds": [
+        0.094375,
+        0.171875
+      ],
+      "pooled_bounds": [
+        0.0075,
+        0.550625
+      ]
+    },
+    "placebo_monotonicity_violations_per_task": 8
+  }
+}

@@ -1,0 +1,10 @@
+# Versions used to produce the results (Python 3.12, Linux x86-64).
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+pandas==2.3.3
+pyarrow==21.0.0
+joblib==1.6.0
+threadpoolctl==3.8.0
+matplotlib==3.11.2
+pytest==9.2.0

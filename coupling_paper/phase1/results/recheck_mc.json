@@ -1,0 +1,1738 @@
+{
+ "pairs": 1000,
+ "flagged_tasks": 16,
+ "significant_placebo_violations": 0,
+ "significant_bound_violations": 0,
+ "tasks": [
+  {
+   "sd": 0.025,
+   "seed": 650002,
+   "reasons": [
+    "placebo_monotonicity"
+   ],
+   "placebo_soft_agreement_increments": [
+    {
+     "rho": [
+      0.0,
+      0.25
+     ],
+     "diff": 0.000827588674903283,
+     "ci": [
+      0.00026291375288286145,
+      0.0013788151957534012
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.25,
+      0.5
+     ],
+     "diff": 0.0012637144915373269,
+     "ci": [
+      0.0004970124159956954,
+      0.0020591104041703953
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.5,
+      0.75
+     ],
+     "diff": 0.0011579128594244553,
+     "ci": [
+      0.000498536586594641,
+      0.0018500495406928075
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.75,
+      0.9
+     ],
+     "diff": 0.0019012494947197047,
+     "ci": [
+      0.0013196377967134893,
+      0.0025363363662878544
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.9,
+      0.95
+     ],
+     "diff": 0.0006713104561368501,
+     "ci": [
+      0.0002534744609803456,
+      0.0011298660321481305
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.95,
+      1.0
+     ],
+     "diff": 0.0026992986965382426,
+     "ci": [
+      0.002150997091407989,
+      0.0032879728185995194
+     ],
+     "significant_violation": false
+    }
+   ],
+   "arm_local": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_transfer": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_icm": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   }
+  },
+  {
+   "sd": 0.025,
+   "seed": 650008,
+   "reasons": [
+    "placebo_monotonicity"
+   ],
+   "placebo_soft_agreement_increments": [
+    {
+     "rho": [
+      0.0,
+      0.25
+     ],
+     "diff": 2.1531896670374807e-06,
+     "ci": [
+      2.3935483814774283e-07,
+      4.188222698156377e-06
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.25,
+      0.5
+     ],
+     "diff": 3.827668584579058e-06,
+     "ci": [
+      1.7344411696486038e-06,
+      6.04052003328126e-06
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.5,
+      0.75
+     ],
+     "diff": 7.595568080288939e-06,
+     "ci": [
+      5.26307113380664e-06,
+      1.0047689060542986e-05
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.75,
+      0.9
+     ],
+     "diff": 5.562109754227662e-06,
+     "ci": [
+      3.409048321802777e-06,
+      7.896100391331487e-06
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.9,
+      0.95
+     ],
+     "diff": 3.1697578756800793e-06,
+     "ci": [
+      1.5550265829993303e-06,
+      5.143168655554786e-06
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.95,
+      1.0
+     ],
+     "diff": 8.0143595185318e-06,
+     "ci": [
+      5.861319550115263e-06,
+      1.0406626090483484e-05
+     ],
+     "significant_violation": false
+    }
+   ],
+   "arm_local": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_transfer": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_icm": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   }
+  },
+  {
+   "sd": 0.025,
+   "seed": 650032,
+   "reasons": [
+    "placebo_monotonicity"
+   ],
+   "placebo_soft_agreement_increments": [
+    {
+     "rho": [
+      0.0,
+      0.25
+     ],
+     "diff": 9.666618297221218e-05,
+     "ci": [
+      3.505589348210209e-05,
+      0.00016055621232413314
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.25,
+      0.5
+     ],
+     "diff": 0.00011487920622875358,
+     "ci": [
+      5.6131781799878526e-05,
+      0.00017732172898774878
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.5,
+      0.75
+     ],
+     "diff": 0.0002396711945032509,
+     "ci": [
+      0.00016481541443806325,
+      0.0003225289871247909
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.75,
+      0.9
+     ],
+     "diff": 0.00012882841082296147,
+     "ci": [
+      8.016182597328515e-05,
+      0.000179663579789273
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.9,
+      0.95
+     ],
+     "diff": 8.718097564673743e-05,
+     "ci": [
+      4.653868828962423e-05,
+      0.00013216326761312722
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.95,
+      1.0
+     ],
+     "diff": 0.0001543904592665546,
+     "ci": [
+      0.00011364032733472534,
+      0.00019730268479639285
+     ],
+     "significant_violation": false
+    }
+   ],
+   "arm_local": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_transfer": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_icm": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   }
+  },
+  {
+   "sd": 0.025,
+   "seed": 650033,
+   "reasons": [
+    "placebo_monotonicity"
+   ],
+   "placebo_soft_agreement_increments": [
+    {
+     "rho": [
+      0.0,
+      0.25
+     ],
+     "diff": 0.0026520262512788463,
+     "ci": [
+      7.325706553263851e-05,
+      0.005339999570785913
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.25,
+      0.5
+     ],
+     "diff": -0.000471817204077298,
+     "ci": [
+      -0.002813553982467037,
+      0.001878113809888577
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.5,
+      0.75
+     ],
+     "diff": 0.002264252007290723,
+     "ci": [
+      -0.00041035535568537747,
+      0.0050464823861278455
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.75,
+      0.9
+     ],
+     "diff": 0.006306711585461559,
+     "ci": [
+      0.003741708476138796,
+      0.008997961485488705
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.9,
+      0.95
+     ],
+     "diff": 0.0023453192692550217,
+     "ci": [
+      0.0009615658601142276,
+      0.004018575375738283
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.95,
+      1.0
+     ],
+     "diff": 0.006199204257830257,
+     "ci": [
+      0.0038750985517791575,
+      0.008862558562042112
+     ],
+     "significant_violation": false
+    }
+   ],
+   "arm_local": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_transfer": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_icm": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   }
+  },
+  {
+   "sd": 0.025,
+   "seed": 650039,
+   "reasons": [
+    "placebo_monotonicity"
+   ],
+   "placebo_soft_agreement_increments": [
+    {
+     "rho": [
+      0.0,
+      0.25
+     ],
+     "diff": 0.00034885475338462,
+     "ci": [
+      -0.0001561360970622935,
+      0.0008343343843989024
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.25,
+      0.5
+     ],
+     "diff": 0.0007258239287928693,
+     "ci": [
+      0.0002348984317542337,
+      0.0012425967469728999
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.5,
+      0.75
+     ],
+     "diff": 0.000817042706814652,
+     "ci": [
+      0.0003165989637893751,
+      0.0013273342383877515
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.75,
+      0.9
+     ],
+     "diff": 0.0018594006233404348,
+     "ci": [
+      0.0012724268298128524,
+      0.0024679713334479518
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.9,
+      0.95
+     ],
+     "diff": 0.0006102721076622488,
+     "ci": [
+      0.00030097004391846865,
+      0.0009425291907874129
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.95,
+      1.0
+     ],
+     "diff": 0.001964791801465009,
+     "ci": [
+      0.001452229903067981,
+      0.0024886241490386482
+     ],
+     "significant_violation": false
+    }
+   ],
+   "arm_local": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_transfer": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_icm": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   }
+  },
+  {
+   "sd": 0.1,
+   "seed": 660000,
+   "reasons": [
+    "bound_local",
+    "bound_transfer"
+   ],
+   "placebo_soft_agreement_increments": [
+    {
+     "rho": [
+      0.0,
+      0.25
+     ],
+     "diff": 0.0026568363112994334,
+     "ci": [
+      0.0006855567427868546,
+      0.0048327729388366455
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.25,
+      0.5
+     ],
+     "diff": 0.001988339753947235,
+     "ci": [
+      -0.0003579340528810386,
+      0.0045608422244005475
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.5,
+      0.75
+     ],
+     "diff": 0.0030207114606203077,
+     "ci": [
+      0.00033780860915969923,
+      0.0057463217285824405
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.75,
+      0.9
+     ],
+     "diff": 0.008310649089335896,
+     "ci": [
+      0.005770192685986451,
+      0.011147664870723164
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.9,
+      0.95
+     ],
+     "diff": 0.0025607991129634935,
+     "ci": [
+      0.0008871995301163697,
+      0.00440861623275163
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.95,
+      1.0
+     ],
+     "diff": 0.010173414425117891,
+     "ci": [
+      0.008019601743714433,
+      0.012518941714930317
+     ],
+     "significant_violation": false
+    }
+   ],
+   "arm_local": {
+    "B": 0.17839008779507137,
+    "h1_minus_h0": -0.007,
+    "ci": [
+     -0.013,
+     -0.002
+    ],
+    "significant_violation": false
+   },
+   "arm_transfer": {
+    "B": 0.17839008779507137,
+    "h1_minus_h0": -0.007,
+    "ci": [
+     -0.013,
+     -0.002
+    ],
+    "significant_violation": false
+   },
+   "arm_icm": {
+    "B": 0.2508311627347326,
+    "h1_minus_h0": -0.008,
+    "ci": [
+     -0.019,
+     0.003
+    ],
+    "significant_violation": false
+   }
+  },
+  {
+   "sd": 0.1,
+   "seed": 660008,
+   "reasons": [
+    "placebo_monotonicity"
+   ],
+   "placebo_soft_agreement_increments": [
+    {
+     "rho": [
+      0.0,
+      0.25
+     ],
+     "diff": -0.0028668113246313734,
+     "ci": [
+      -0.00855092869429247,
+      0.0026400469151159726
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.25,
+      0.5
+     ],
+     "diff": 0.005225531043964366,
+     "ci": [
+      -0.0003203135407833855,
+      0.010707118641379985
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.5,
+      0.75
+     ],
+     "diff": 0.007330138499661112,
+     "ci": [
+      0.0019009594573233533,
+      0.013140286585123392
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.75,
+      0.9
+     ],
+     "diff": 0.012258227853997652,
+     "ci": [
+      0.0071262940535915115,
+      0.017478566476206155
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.9,
+      0.95
+     ],
+     "diff": 0.011778638329124068,
+     "ci": [
+      0.008295095129416653,
+      0.015140728512486665
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.95,
+      1.0
+     ],
+     "diff": 0.04153316147544363,
+     "ci": [
+      0.03652842186864331,
+      0.046711510127637114
+     ],
+     "significant_violation": false
+    }
+   ],
+   "arm_local": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_transfer": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_icm": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   }
+  },
+  {
+   "sd": 0.1,
+   "seed": 660011,
+   "reasons": [
+    "placebo_monotonicity"
+   ],
+   "placebo_soft_agreement_increments": [
+    {
+     "rho": [
+      0.0,
+      0.25
+     ],
+     "diff": 0.0163252213995038,
+     "ci": [
+      0.0035619630580398334,
+      0.0295858547696212
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.25,
+      0.5
+     ],
+     "diff": 0.018279812895031004,
+     "ci": [
+      0.006279920532739484,
+      0.03095614361225036
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.5,
+      0.75
+     ],
+     "diff": 0.06965457420004677,
+     "ci": [
+      0.05501688872402602,
+      0.08432096431184559
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.75,
+      0.9
+     ],
+     "diff": 0.06711611533649503,
+     "ci": [
+      0.054367999109179915,
+      0.08034069175079667
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.9,
+      0.95
+     ],
+     "diff": 0.045466043576301615,
+     "ci": [
+      0.035573858349236924,
+      0.05589697459274871
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.95,
+      1.0
+     ],
+     "diff": 0.10972077599463387,
+     "ci": [
+      0.09411370178922601,
+      0.12609497957187057
+     ],
+     "significant_violation": false
+    }
+   ],
+   "arm_local": {
+    "B": 1.0,
+    "h1_minus_h0": -0.181,
+    "ci": [
+     -0.205,
+     -0.157
+    ],
+    "significant_violation": false
+   },
+   "arm_transfer": {
+    "B": 1.0,
+    "h1_minus_h0": -0.181,
+    "ci": [
+     -0.205,
+     -0.157
+    ],
+    "significant_violation": false
+   },
+   "arm_icm": {
+    "B": 0.1591817331053002,
+    "h1_minus_h0": -0.003,
+    "ci": [
+     -0.009,
+     0.003
+    ],
+    "significant_violation": false
+   }
+  },
+  {
+   "sd": 0.1,
+   "seed": 660015,
+   "reasons": [
+    "placebo_monotonicity"
+   ],
+   "placebo_soft_agreement_increments": [
+    {
+     "rho": [
+      0.0,
+      0.25
+     ],
+     "diff": 0.010142677559793775,
+     "ci": [
+      -0.003073359302666394,
+      0.023252557758913408
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.25,
+      0.5
+     ],
+     "diff": 0.043631157119094384,
+     "ci": [
+      0.03178452973097625,
+      0.05574824276351204
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.5,
+      0.75
+     ],
+     "diff": 0.06707497255207413,
+     "ci": [
+      0.05324646769351888,
+      0.081062683956239
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.75,
+      0.9
+     ],
+     "diff": 0.0840729877891529,
+     "ci": [
+      0.0712424824239788,
+      0.09671208944858843
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.9,
+      0.95
+     ],
+     "diff": 0.03098014679123534,
+     "ci": [
+      0.022996230176366515,
+      0.039015042281017584
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.95,
+      1.0
+     ],
+     "diff": 0.1058871414126217,
+     "ci": [
+      0.09306862675128758,
+      0.11939749988124089
+     ],
+     "significant_violation": false
+    }
+   ],
+   "arm_local": {
+    "B": 0.5621777110953646,
+    "h1_minus_h0": -0.217,
+    "ci": [
+     -0.242,
+     -0.191
+    ],
+    "significant_violation": false
+   },
+   "arm_transfer": {
+    "B": 0.5621777110953646,
+    "h1_minus_h0": -0.217,
+    "ci": [
+     -0.242,
+     -0.191
+    ],
+    "significant_violation": false
+   },
+   "arm_icm": {
+    "B": 0.20601014030688944,
+    "h1_minus_h0": -0.015,
+    "ci": [
+     -0.036,
+     0.005
+    ],
+    "significant_violation": false
+   }
+  },
+  {
+   "sd": 0.1,
+   "seed": 660017,
+   "reasons": [
+    "bound_icm"
+   ],
+   "placebo_soft_agreement_increments": [
+    {
+     "rho": [
+      0.0,
+      0.25
+     ],
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.25,
+      0.5
+     ],
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.5,
+      0.75
+     ],
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.75,
+      0.9
+     ],
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.9,
+      0.95
+     ],
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.95,
+      1.0
+     ],
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant_violation": false
+    }
+   ],
+   "arm_local": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_transfer": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_icm": {
+    "B": 0.0,
+    "h1_minus_h0": -0.016,
+    "ci": [
+     -0.053,
+     0.022
+    ],
+    "significant_violation": false
+   }
+  },
+  {
+   "sd": 0.1,
+   "seed": 660018,
+   "reasons": [
+    "bound_local",
+    "bound_transfer"
+   ],
+   "placebo_soft_agreement_increments": [
+    {
+     "rho": [
+      0.0,
+      0.25
+     ],
+     "diff": 0.019999999730945982,
+     "ci": [
+      0.00899999987892569,
+      0.03199999956951356
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.25,
+      0.5
+     ],
+     "diff": 0.013999999811662184,
+     "ci": [
+      0.003999999946189196,
+      0.023999999677135175
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.5,
+      0.75
+     ],
+     "diff": 0.029999999596418966,
+     "ci": [
+      0.01899999974439868,
+      0.04199999943498656
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.75,
+      0.9
+     ],
+     "diff": 0.03899999947534466,
+     "ci": [
+      0.02699999963677707,
+      0.051999999300459544
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.9,
+      0.95
+     ],
+     "diff": 0.011999999838567588,
+     "ci": [
+      0.005999999919283794,
+      0.01899999974439868
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.95,
+      1.0
+     ],
+     "diff": 0.034999999529155466,
+     "ci": [
+      0.023999999677135175,
+      0.04699999936772305
+     ],
+     "significant_violation": false
+    }
+   ],
+   "arm_local": {
+    "B": 0.08189999999999999,
+    "h1_minus_h0": -0.068,
+    "ci": [
+     -0.084,
+     -0.053
+    ],
+    "significant_violation": false
+   },
+   "arm_transfer": {
+    "B": 0.08189999999999999,
+    "h1_minus_h0": -0.068,
+    "ci": [
+     -0.084,
+     -0.053
+    ],
+    "significant_violation": false
+   },
+   "arm_icm": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   }
+  },
+  {
+   "sd": 0.1,
+   "seed": 660023,
+   "reasons": [
+    "placebo_monotonicity"
+   ],
+   "placebo_soft_agreement_increments": [
+    {
+     "rho": [
+      0.0,
+      0.25
+     ],
+     "diff": 0.006554801907366018,
+     "ci": [
+      0.003419809667579034,
+      0.00979920453142343
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.25,
+      0.5
+     ],
+     "diff": 0.007925000706252353,
+     "ci": [
+      0.00502786939022887,
+      0.010766432495413807
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.5,
+      0.75
+     ],
+     "diff": 0.0071721241782330735,
+     "ci": [
+      0.004193725320642669,
+      0.009908752785594081
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.75,
+      0.9
+     ],
+     "diff": 0.011420195395150096,
+     "ci": [
+      0.008783938826046271,
+      0.014072421176144424
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.9,
+      0.95
+     ],
+     "diff": 0.00701013149645782,
+     "ci": [
+      0.005096403382977173,
+      0.00904224081461458
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.95,
+      1.0
+     ],
+     "diff": 0.017222376552313078,
+     "ci": [
+      0.014779152883878176,
+      0.01980233376075346
+     ],
+     "significant_violation": false
+    }
+   ],
+   "arm_local": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_transfer": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_icm": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   }
+  },
+  {
+   "sd": 0.1,
+   "seed": 660027,
+   "reasons": [
+    "placebo_monotonicity"
+   ],
+   "placebo_soft_agreement_increments": [
+    {
+     "rho": [
+      0.0,
+      0.25
+     ],
+     "diff": 0.01570257640168476,
+     "ci": [
+      -0.0057591595879075835,
+      0.03627352470989736
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.25,
+      0.5
+     ],
+     "diff": 0.017237187834753465,
+     "ci": [
+      -0.006736069711637883,
+      0.04054253786817852
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.5,
+      0.75
+     ],
+     "diff": 0.06961213131019474,
+     "ci": [
+      0.04281290226116743,
+      0.09748143608594502
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.75,
+      0.9
+     ],
+     "diff": 0.13692522557206632,
+     "ci": [
+      0.11356283042820402,
+      0.16107425895089916
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.9,
+      0.95
+     ],
+     "diff": 0.10820206901530259,
+     "ci": [
+      0.09013917161873795,
+      0.12762971922145183
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.95,
+      1.0
+     ],
+     "diff": 0.22272476021480117,
+     "ci": [
+      0.19734848405011554,
+      0.24722878988009347
+     ],
+     "significant_violation": false
+    }
+   ],
+   "arm_local": {
+    "B": 1.0,
+    "h1_minus_h0": -0.291,
+    "ci": [
+     -0.32,
+     -0.263
+    ],
+    "significant_violation": false
+   },
+   "arm_transfer": {
+    "B": 1.0,
+    "h1_minus_h0": -0.291,
+    "ci": [
+     -0.32,
+     -0.263
+    ],
+    "significant_violation": false
+   },
+   "arm_icm": {
+    "B": 1.0,
+    "h1_minus_h0": -0.12,
+    "ci": [
+     -0.141,
+     -0.1
+    ],
+    "significant_violation": false
+   }
+  },
+  {
+   "sd": 0.1,
+   "seed": 660028,
+   "reasons": [
+    "placebo_monotonicity"
+   ],
+   "placebo_soft_agreement_increments": [
+    {
+     "rho": [
+      0.0,
+      0.25
+     ],
+     "diff": 0.0043310406189453485,
+     "ci": [
+      0.0008656673574313978,
+      0.007968890456908668
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.25,
+      0.5
+     ],
+     "diff": 0.004686153682467114,
+     "ci": [
+      0.0003919976337294,
+      0.009027384782125121
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.5,
+      0.75
+     ],
+     "diff": 0.0024255693133935765,
+     "ci": [
+      -0.0014455761856701755,
+      0.006367887740394399
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.75,
+      0.9
+     ],
+     "diff": 0.009158461126514852,
+     "ci": [
+      0.0057893745557538205,
+      0.012482705398010614
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.9,
+      0.95
+     ],
+     "diff": 0.006592405412630029,
+     "ci": [
+      0.003848887546699775,
+      0.009460594754643054
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.95,
+      1.0
+     ],
+     "diff": 0.02023165395362,
+     "ci": [
+      0.017066117532885852,
+      0.023780081105102425
+     ],
+     "significant_violation": false
+    }
+   ],
+   "arm_local": {
+    "B": 0.056198266797046294,
+    "h1_minus_h0": -0.013,
+    "ci": [
+     -0.02,
+     -0.007
+    ],
+    "significant_violation": false
+   },
+   "arm_transfer": {
+    "B": 0.056198266797046294,
+    "h1_minus_h0": -0.013,
+    "ci": [
+     -0.02,
+     -0.007
+    ],
+    "significant_violation": false
+   },
+   "arm_icm": {
+    "B": 0.06035338027083486,
+    "h1_minus_h0": -0.011,
+    "ci": [
+     -0.018,
+     -0.005
+    ],
+    "significant_violation": false
+   }
+  },
+  {
+   "sd": 0.1,
+   "seed": 660037,
+   "reasons": [
+    "placebo_monotonicity"
+   ],
+   "placebo_soft_agreement_increments": [
+    {
+     "rho": [
+      0.0,
+      0.25
+     ],
+     "diff": 0.0053430929312020614,
+     "ci": [
+      0.0021477557494164494,
+      0.008701655673244307
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.25,
+      0.5
+     ],
+     "diff": 0.00715134541196514,
+     "ci": [
+      0.003482607044569889,
+      0.011113717914005464
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.5,
+      0.75
+     ],
+     "diff": 0.009599699392482527,
+     "ci": [
+      0.005408714433056124,
+      0.01361924526010678
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.75,
+      0.9
+     ],
+     "diff": 0.014003605621676825,
+     "ci": [
+      0.010458177389062535,
+      0.01769938974201803
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.9,
+      0.95
+     ],
+     "diff": 0.005614106641747263,
+     "ci": [
+      0.0033119106624399197,
+      0.00791681177845923
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.95,
+      1.0
+     ],
+     "diff": 0.022963997340066405,
+     "ci": [
+      0.01991586695145339,
+      0.026291130084155304
+     ],
+     "significant_violation": false
+    }
+   ],
+   "arm_local": {
+    "B": 0.14653168040420825,
+    "h1_minus_h0": -0.003,
+    "ci": [
+     -0.007,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_transfer": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_icm": {
+    "B": 0.2504386411567232,
+    "h1_minus_h0": 0.001,
+    "ci": [
+     -0.008,
+     0.01
+    ],
+    "significant_violation": false
+   }
+  },
+  {
+   "sd": 0.1,
+   "seed": 660039,
+   "reasons": [
+    "placebo_monotonicity"
+   ],
+   "placebo_soft_agreement_increments": [
+    {
+     "rho": [
+      0.0,
+      0.25
+     ],
+     "diff": 0.001422425405440455,
+     "ci": [
+      0.00039673334592622134,
+      0.0025099772450931793
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.25,
+      0.5
+     ],
+     "diff": 0.0017076851882294008,
+     "ci": [
+      0.00044344296763260593,
+      0.002982121723915051
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.5,
+      0.75
+     ],
+     "diff": 0.001012956001309998,
+     "ci": [
+      -0.00012641461053042636,
+      0.0021445063161064978
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.75,
+      0.9
+     ],
+     "diff": 0.002607850094392507,
+     "ci": [
+      0.0015578922809163693,
+      0.003830010200089273
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.9,
+      0.95
+     ],
+     "diff": 0.0012620813333571533,
+     "ci": [
+      0.0006722957458750341,
+      0.001961041405826191
+     ],
+     "significant_violation": false
+    },
+    {
+     "rho": [
+      0.95,
+      1.0
+     ],
+     "diff": 0.0034495199910020355,
+     "ci": [
+      0.0023094457891467313,
+      0.004696602612684952
+     ],
+     "significant_violation": false
+    }
+   ],
+   "arm_local": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_transfer": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   },
+   "arm_icm": {
+    "B": 0.0,
+    "h1_minus_h0": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "significant_violation": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "pairs": 120,
+ "degree_violations": 0,
+ "lemma_violations": 0,
+ "lemma_max_ratio": 0.33333333333333387,
+ "placebo_transitive_violations": 0,
+ "placebo_nontransitive_increasing": 1
+}

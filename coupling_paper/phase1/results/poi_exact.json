@@ -1,0 +1,8 @@
+{
+  "placebo_poi_max_abs_dev_from_half": 3.3306690738754696e-16,
+  "bound_violations": 0,
+  "pairs": 300,
+  "span_over_bound_median": 0.009022881311401592,
+  "span_over_bound_max": 0.19235943502010236,
+  "placebo_strict_harm_at_rho0_max": 0.41222090076374884
+}

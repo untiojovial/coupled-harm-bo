@@ -1,0 +1,234 @@
+{
+ "candidates": {
+  "0.0003": {
+   "tasks": 24,
+   "median_s_over_delta": 0.31996482844819507,
+   "flips_any_primary": 0,
+   "flips_per_arm": {
+    "transfer": 0,
+    "icm": 0,
+    "icm_0.25": 0,
+    "icm_0.1": 0,
+    "rgpe": 0,
+    "local": 0
+   },
+   "median_overlap": {
+    "transfer": 1.0,
+    "icm": 0.42083100000000007,
+    "icm_0.25": 0.48499649999999994,
+    "icm_0.1": 0.581251,
+    "rgpe": 0.4183355
+   },
+   "mean_placebo_h0": 0.008333333333333333,
+   "median_placebo_h0": 0.01,
+   "mean_h1_by_arm": {
+    "transfer": 0.0004166666666666667,
+    "icm": 0.27416666666666667,
+    "icm_0.25": 0.26125000000000004,
+    "icm_0.1": 0.245,
+    "rgpe": 0.22958333333333333
+   },
+   "median_diagnostic": 0.01
+  },
+  "0.001": {
+   "tasks": 24,
+   "median_s_over_delta": 2.9363899940852596,
+   "flips_any_primary": 0,
+   "flips_per_arm": {
+    "transfer": 0,
+    "icm": 0,
+    "icm_0.25": 0,
+    "icm_0.1": 0,
+    "rgpe": 0,
+    "local": 0
+   },
+   "median_overlap": {
+    "transfer": 1.0,
+    "icm": 0.42708250000000003,
+    "icm_0.25": 0.4816659999999999,
+    "icm_0.1": 0.5616645,
+    "rgpe": 0.4341685
+   },
+   "mean_placebo_h0": 0.02791666666666667,
+   "median_placebo_h0": 0.02,
+   "mean_h1_by_arm": {
+    "transfer": 0.0008333333333333334,
+    "icm": 0.28833333333333333,
+    "icm_0.25": 0.26333333333333336,
+    "icm_0.1": 0.26125,
+    "rgpe": 0.23291666666666666
+   },
+   "median_diagnostic": 0.03
+  },
+  "0.003": {
+   "tasks": 24,
+   "median_s_over_delta": 5.032584593118397,
+   "flips_any_primary": 2,
+   "flips_per_arm": {
+    "transfer": 2,
+    "icm": 0,
+    "icm_0.25": 0,
+    "icm_0.1": 0,
+    "rgpe": 0,
+    "local": 2
+   },
+   "median_overlap": {
+    "transfer": 1.0,
+    "icm": 0.42791699999999994,
+    "icm_0.25": 0.492498,
+    "icm_0.1": 0.5604184999999999,
+    "rgpe": 0.4170815
+   },
+   "mean_placebo_h0": 0.06583333333333334,
+   "median_placebo_h0": 0.06,
+   "mean_h1_by_arm": {
+    "transfer": 0.0025,
+    "icm": 0.27666666666666667,
+    "icm_0.25": 0.2604166666666667,
+    "icm_0.1": 0.23666666666666666,
+    "rgpe": 0.23416666666666666
+   },
+   "median_diagnostic": 0.05
+  },
+  "0.01": {
+   "tasks": 24,
+   "median_s_over_delta": 8.378156550653975,
+   "flips_any_primary": 18,
+   "flips_per_arm": {
+    "transfer": 18,
+    "icm": 0,
+    "icm_0.25": 0,
+    "icm_0.1": 0,
+    "rgpe": 0,
+    "local": 18
+   },
+   "median_overlap": {
+    "transfer": 0.9908335,
+    "icm": 0.47291649999999996,
+    "icm_0.25": 0.518751,
+    "icm_0.1": 0.588747,
+    "rgpe": 0.42417249999999995
+   },
+   "mean_placebo_h0": 0.14875000000000002,
+   "median_placebo_h0": 0.165,
+   "mean_h1_by_arm": {
+    "transfer": 0.01916666666666667,
+    "icm": 0.24208333333333334,
+    "icm_0.25": 0.2270833333333333,
+    "icm_0.1": 0.22708333333333333,
+    "rgpe": 0.18916666666666668
+   },
+   "median_diagnostic": 0.14
+  },
+  "0.03": {
+   "tasks": 24,
+   "median_s_over_delta": 13.836296440658721,
+   "flips_any_primary": 12,
+   "flips_per_arm": {
+    "transfer": 12,
+    "icm": 0,
+    "icm_0.25": 0,
+    "icm_0.1": 0,
+    "rgpe": 0,
+    "local": 23
+   },
+   "median_overlap": {
+    "transfer": 0.8775005,
+    "icm": 0.5129189999999999,
+    "icm_0.25": 0.5520825,
+    "icm_0.1": 0.619165,
+    "rgpe": 0.480418
+   },
+   "mean_placebo_h0": 0.25583333333333336,
+   "median_placebo_h0": 0.25,
+   "mean_h1_by_arm": {
+    "transfer": 0.08916666666666667,
+    "icm": 0.22416666666666665,
+    "icm_0.25": 0.21333333333333335,
+    "icm_0.1": 0.2241666666666667,
+    "rgpe": 0.17416666666666666
+   },
+   "median_diagnostic": 0.28
+  },
+  "0.1": {
+   "tasks": 24,
+   "median_s_over_delta": 18.752997748792602,
+   "flips_any_primary": 6,
+   "flips_per_arm": {
+    "transfer": 4,
+    "icm": 0,
+    "icm_0.25": 0,
+    "icm_0.1": 0,
+    "rgpe": 2,
+    "local": 24
+   },
+   "median_overlap": {
+    "transfer": 0.663751,
+    "icm": 0.503333,
+    "icm_0.25": 0.5395855,
+    "icm_0.1": 0.6141654999999999,
+    "rgpe": 0.48916649999999995
+   },
+   "mean_placebo_h0": 0.36125000000000007,
+   "median_placebo_h0": 0.37,
+   "mean_h1_by_arm": {
+    "transfer": 0.16333333333333333,
+    "icm": 0.18625000000000003,
+    "icm_0.25": 0.21624999999999997,
+    "icm_0.1": 0.23083333333333333,
+    "rgpe": 0.14958333333333335
+   },
+   "median_diagnostic": 0.38
+  },
+  "0.3": {
+   "tasks": 24,
+   "median_s_over_delta": 27.30587241437385,
+   "flips_any_primary": 2,
+   "flips_per_arm": {
+    "transfer": 1,
+    "icm": 0,
+    "icm_0.25": 1,
+    "icm_0.1": 1,
+    "rgpe": 1,
+    "local": 24
+   },
+   "median_overlap": {
+    "transfer": 0.5558350000000001,
+    "icm": 0.43874599999999997,
+    "icm_0.25": 0.469168,
+    "icm_0.1": 0.5254194999999999,
+    "rgpe": 0.416665
+   },
+   "mean_placebo_h0": 0.38625,
+   "median_placebo_h0": 0.405,
+   "mean_h1_by_arm": {
+    "transfer": 0.12166666666666666,
+    "icm": 0.14333333333333334,
+    "icm_0.25": 0.17666666666666667,
+    "icm_0.1": 0.22416666666666665,
+    "rgpe": 0.13291666666666668
+   },
+   "median_diagnostic": 0.37
+  }
+ },
+ "rule_targets": {
+  "low": 0.03,
+  "mid": 0.15,
+  "high": 0.35
+ },
+ "chosen_levels": {
+  "low": 0.001,
+  "mid": 0.01,
+  "high": 0.1
+ },
+ "first_rule_targets": {
+  "low": 0.5,
+  "mid": 2.0,
+  "high": 8.0
+ },
+ "first_rule_choice": {
+  "low": 0.0003,
+  "mid": 0.001,
+  "high": 0.01
+ }
+}
